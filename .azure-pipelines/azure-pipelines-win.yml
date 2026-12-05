@@ -5,7 +5,7 @@
 jobs:
 - job: win
   pool:
-    vmImage: windows-2022
+    vmImage: $(vm_image)
   strategy:
     matrix:
       win_64_is_abi3falseis_freethreadingtruepython3.14.____cp314t:
@@ -18,6 +18,18 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+      win_64_is_abi3falseis_freethreadingtruepython3.15.____cp315t:
+        CONFIG: win_64_is_abi3falseis_freethreadingtruepython3.15.____cp315t
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
       win_64_is_abi3trueis_freethreadingfalsepython3.12.____cpython:
         CONFIG: win_64_is_abi3trueis_freethreadingfalsepython3.12.____cpython
         UPLOAD_PACKAGES: 'True'
@@ -28,9 +40,12 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
   timeoutInMinutes: 360
   variables:
-    UPLOAD_TEMP: D:\\tmp
+  - name: UPLOAD_TEMP
+    value: D:\\tmp
+  - group: anaconda-org
 
   steps:
     - script: |

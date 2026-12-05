@@ -45,10 +45,38 @@ Current build status
                 </a>
               </td>
             </tr><tr>
+              <td>osx_64_is_abi3falseis_freethreadingtruepython3.15.____cp315t</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7543&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/discretize-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3falseis_freethreadingtruepython3.15.____cp315t" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
               <td>osx_64_is_abi3trueis_freethreadingfalsepython3.12.____cpython</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7543&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/discretize-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_abi3trueis_freethreadingfalsepython3.12.____cpython" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_is_abi3falseis_freethreadingtruepython3.14.____cp314t</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7543&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/discretize-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_is_abi3falseis_freethreadingtruepython3.14.____cp314t" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_is_abi3falseis_freethreadingtruepython3.15.____cp315t</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7543&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/discretize-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_is_abi3falseis_freethreadingtruepython3.15.____cp315t" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_is_abi3trueis_freethreadingfalsepython3.12.____cpython</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=7543&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/discretize-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_is_abi3trueis_freethreadingfalsepython3.12.____cpython" alt="variant">
                 </a>
               </td>
             </tr>
